@@ -16,14 +16,13 @@
 
 ## 🧑‍💻 About me
 
-Software Developer with 2+ years of experience building and maintaining web applications, REST APIs and full-stack solutions.
+Software Developer with 2+ years of experience building and maintaining production web and mobile applications, REST APIs, and full-stack solutions.
 
-My primary focus is Backend Development with Python and FastAPI, working with PostgreSQL, API integrations, authentication and automated testing.
+I work across frontend and backend development, mainly with React, TypeScript, React Native, Node.js, Python, FastAPI, and PostgreSQL. My experience also includes API integrations, authentication, automated testing, Docker, CI/CD, and process automation.
 
-I also have experience with React, TypeScript and Node.js, along with Docker, CI/CD and process automation.
+Throughout my work, I've contributed to solutions that delivered measurable results, including 40% less operational rework through an asset management system with QR Code tracking and 30% less time spent on repetitive tasks through n8n workflows and AI integrations.
 
-I'm particularly interested in backend engineering, AI integrations, RAG systems and building reliable software solutions.
-
+I'm also interested in AI-powered applications, LLMs, RAG, embeddings, and document processing, combining software engineering and AI to build practical, reliable, and maintainable solutions.
 <details open> 
   <summary><h2>🚀 Featured Projects</h2></summary>
 
